@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RoundData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/round_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+vampire_count = 6
+vampire_hp = 5.0
+vampire_player_damage = 10.0
+vampire_barricade_damage = 1.5
+vampire_speed = 24.0
+size_tier = 1
+spawn_interval = 26.0

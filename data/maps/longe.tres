@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MapData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/map_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "longe"
+display_name = "Longe"
+travel_hours = 3.0
+room_size = Vector2(380, 190)
+loot = [
+{"kind": "weapon", "id": "taco", "amount": 1, "container": false},
+{"kind": "weapon", "id": "cano", "amount": 1, "container": false},
+{"kind": "item", "id": "barricada", "amount": 4, "container": false},
+{"kind": "item", "id": "comida", "amount": 3, "container": false},
+{"kind": "item", "id": "agua", "amount": 3, "container": false},
+{"kind": "item", "id": "kit_vida", "amount": 3, "container": true}
+]

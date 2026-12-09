@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MapData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/map_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "perto"
+display_name = "Perto"
+travel_hours = 1.0
+room_size = Vector2(220, 120)
+loot = [
+{"kind": "weapon", "id": "pedaco_de_pau", "amount": 1, "container": false},
+{"kind": "item", "id": "barricada", "amount": 2, "container": false},
+{"kind": "item", "id": "comida", "amount": 1, "container": false},
+{"kind": "item", "id": "agua", "amount": 1, "container": false},
+{"kind": "item", "id": "kit_vida", "amount": 1, "container": true}
+]

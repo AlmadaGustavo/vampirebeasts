@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="GameConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/game_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+total_rounds = 7
+day_start_hour = 6.0
+day_end_hour = 19.0
+day_duration_seconds = 300.0
+night_duration_seconds = 300.0
+skip_day_target_hour = 18.5
+player_speed = 70.0
+barricade_max_hits = 10
+barricade_repair_hits = 10
+vampire_speed = 25.0
+vampire_max_hp = 3.0
+vampire_barricade_damage = 1.0
+vampire_barricade_hit_interval = 1.5
+vampire_player_damage = 10.0
+vampire_player_attack_interval = 1.5
+vampire_attack_range = 12.0
+max_health = 100.0
+hunger_loss_per_round = 25.0
+thirst_loss_per_round = 35.0
+starvation_damage_per_second = 0.5
+dehydration_damage_per_second = 0.5
+food_hunger_restore = 30.0
+food_heal = 5.0
+water_thirst_restore = 30.0
+water_heal = 5.0
+medkit_heal = 50.0
+backpack_capacity = 12
+skip_day_status_factor = 1.0

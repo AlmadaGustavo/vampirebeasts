@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "cano"
+display_name = "Pedaço de cano"
+damage = 2.0
+max_durability = 12
+attack_cooldown = 0.6
+reach = 24.0

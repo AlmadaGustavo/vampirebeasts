@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TutorialData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/tutorial_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pages = PackedStringArray("Cada rodada tem um dia e uma noite. De dia você sai para coletar recursos. À noite você fica em casa e se defende.", "O relógio fica no canto da tela. Às 19h a noite chega, e quem estiver fora de casa morre. Volte a tempo!", "Para sair, vá até a porta de baixo da casa e aperte E. Escolha o destino: quanto mais longe, melhores os itens, mas mais horas você gasta na ida e na volta. Só dá para ir a um lugar por dia.", "Nos mapas, aperte E para pegar itens e vasculhar caixas. A mochila tem espaço limitado, e o que você pega não reaparece. Para voltar, vá até a saída verde e aperte E.", "À noite, os vampiros chegam pelas janelas. Aperte E perto de uma janela para colocar uma barricada ou reparar a danificada. Ataque com Espaço: pela fresta só alcança o primeiro da fila, e dentro de casa acerta quem estiver à sua frente. As armas quebram com o uso.", "Fome e sede caem com o tempo. Em zero, elas tiram vida. Use comida (1), água (2) e kit de vida (3). Se a vida chegar a zero, você morre.", "Você pode pular o dia pela mochila (I ou Tab), mas perde a chance de coletar. A noite não pode ser pulada. Boa sorte.")

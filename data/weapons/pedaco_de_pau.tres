@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "pedaco_de_pau"
+display_name = "Pedaço de pau"
+damage = 1.0
+max_durability = 8
+attack_cooldown = 0.45
+reach = 22.0
